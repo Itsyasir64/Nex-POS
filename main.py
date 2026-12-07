@@ -1,0 +1,1 @@
+"""NexPOS application entry point."""
